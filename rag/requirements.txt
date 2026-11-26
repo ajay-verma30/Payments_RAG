@@ -1,0 +1,9 @@
+requests
+python-dotenv
+langchain-text-splitters
+sentence-transformers
+chromadb
+langgraph
+langchain-google-genai
+fastapi
+uvicorn
